@@ -1,0 +1,18 @@
+2026-11-27 05:07:30.081 [info] 
+
+
+
+
+2026-11-27 05:07:30.114 [info] Extension host agent started.
+2026-11-27 05:07:30.141 [info] Started initializing default profile extensions in extensions installation folder. file:///voc/work/.local/share/code-server/extensions
+2026-11-27 05:07:30.176 [info] Completed initializing default profile extensions in extensions installation folder. file:///voc/work/.local/share/code-server/extensions
+2026-11-27 05:07:37.939 [info] [172.16.0.129][e293b7d8][ManagementConnection] New connection established.
+2026-11-27 05:07:43.282 [info] [172.16.0.129][b6702571][ExtensionHostConnection] New connection established.
+2026-11-27 05:07:43.300 [info] [172.16.0.129][b6702571][ExtensionHostConnection] <75> Launched Extension Host Process.
+2026-11-27 06:01:52.596 [info] [172.16.0.129][b6702571][ExtensionHostConnection] The client has reconnected.
+2026-11-27 06:02:14.558 [warning] No ptyHost heartbeat after 6 seconds
+2026-11-27 06:02:18.270 [info] [172.16.0.129][e293b7d8][ManagementConnection] The client has reconnected.
+2026-11-27 06:07:18.551 [info] [172.16.0.129][b6702571][ExtensionHostConnection] <75> Extension Host Process exited with code: 0, signal: null.
+2026-11-27 06:07:22.497 [error] [172.16.0.129][b6702571][ExtensionHostConnection] Unknown reconnection token (seen before).
+2026-11-27 06:07:24.954 [info] [172.16.0.129][6d1fdba4][ExtensionHostConnection] New connection established.
+2026-11-27 06:07:24.968 [info] [172.16.0.129][6d1fdba4][ExtensionHostConnection] <10701> Launched Extension Host Process.

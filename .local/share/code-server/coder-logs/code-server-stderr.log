@@ -1,0 +1,3 @@
+File not found: /usr/local/lib/code-server-4.103.2/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
+[06:02:14] No ptyHost heartbeat after 6 seconds
+[06:07:22] [172.16.0.129][b6702571][ExtensionHostConnection] Unknown reconnection token (seen before).
